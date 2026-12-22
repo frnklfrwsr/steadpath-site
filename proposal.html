@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Designing Finance Tasks to Expose Consequential Errors in Frontier Models | SteadPath Consulting</title>
+  <meta name="description" content="A study of whether human-directed investigation of a simulated business can generate an original, realistic finance task that exposes consequential errors in current frontier models.">
+  <link rel="canonical" href="https://steadpathconsulting.com/proposal.html">
+  <meta property="og:title" content="Designing Finance Tasks to Expose Consequential Errors in Frontier Models | SteadPath Consulting">
+  <meta property="og:description" content="A study of whether human-directed investigation of a simulated business can generate an original, realistic finance task that exposes consequential errors in current frontier models.">
+  <meta property="og:url" content="https://steadpathconsulting.com/proposal.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SteadPath Consulting">
+  <meta property="og:image" content="https://steadpathconsulting.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SteadPath Consulting. Harder tasks for frontier AI, directed by people.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="theme.css?v=7f527e158e">
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="masthead">
+    <a class="brand" href="index.html" aria-label="SteadPath Consulting home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle class="ring" cx="32" cy="32" r="21"/>
+        <circle class="solid" cx="46.8" cy="17.2" r="9.4"/>
+        <circle class="open" cx="17.2" cy="46.8" r="6.6"/>
+      </svg>
+      <span class="brand-name">SteadPath<span>Consulting</span></span>
+    </a>
+    <nav class="menu desktop" aria-label="Main"><a href="research.html" aria-current="true">Research</a>
+<a href="about.html">About</a></nav>
+    <details class="mobile">
+      <summary>Menu</summary>
+      <nav class="menu" aria-label="Main"><a href="research.html" aria-current="true">Research</a>
+<a href="about.html">About</a></nav>
+    </details>
+  </header>
+
+<main id="content" class="reading article study" tabindex="-1">
+<div class="page-lead">
+<h1>Designing Finance Tasks to Expose Consequential Errors in Frontier Models</h1>
+<p class="kicker">Extended research abstract · 20 December 2026</p>
+<p class="standfirst">SteadPath Consulting</p>
+<p class="status">Study proposal · No model results</p>
+</div>
+<div class="page-copy">
+<h2 id="abstract">Abstract</h2>
+<p>This study examines whether human-directed investigation of a simulated business can generate an original, realistic finance task that exposes consequential errors in current frontier models. For a task to qualify, each model tested must make a consequential error in at least one documented attempt. Each finding requires independent professional verification.</p>
+<p>AI agents model how employees respond to mistakes or disruptions. Scripts propagate the effects through the business records. When investigators begin tracing those effects, no assignment for the model exists. A separate team designs the assignment from their findings.</p>
+<p>An error is consequential if acting on the response would materially change a financial decision or its outcome. For example, an accurate account status report may omit an earlier event that triggered a payment obligation. Relying on that report alone could lead to underbilling.</p>
+
+<h2 id="related">Related work</h2>
+<p>In VADE, researchers added reasoning steps to six tasks. The model used to construct them reached the correct conclusion in all 12 runs. It erred on four new tasks built around judgments identified in earlier failures [1]. Data World used GLM 5.3 throughout task construction. Human reviewers helped select questions for realism. As a solver in a different agent framework, GLM 5.3 averaged 67.69 out of 100 [2].</p>
+<p>In SynthCorp, a model applied current loyalty tiers to a historical question in all 12 attempts. The initial reference program made the same error. A log of changes to the tiers helped identify which records governed the answer [3].</p>
+<p>In DealTrace, agents reviewing real transactions often flagged discrepancies between deal memoranda and spreadsheets without citing them in their recommendations [4]. Valid but Wrong used rules drawn from past failures to evaluate model-generated household financial plans. Some plans passed format checks yet left employer matching funds unclaimed [5].</p>
+
+<h2 id="rationale">Rationale for the method</h2>
+<p>DealTrace and Valid but Wrong examine errors in predefined assignments. Data World and SynthCorp derive tasks from simulated environments. Here, the question is how to discover which decision to test. Asking agents to design hard tasks may bias the search toward familiar errors. A practitioner gives investigators distinct objectives and limits what each can see. Together, their findings may show that a detail immaterial to one decision changes another. Each case will document how the task emerged and which judgment it requires.</p>
+
+<section class="case" id="festival" aria-labelledby="festival-title">
+<p class="case-label">Hypothetical festival · 1 of 2 · Illustration only · No model results</p>
+<h2 id="festival-title">One ticket, two entry times</h2>
+<p>A music festival lets guests leave and come back on the same ticket. At the end of the night, the organizer has to settle two contracts. Both count each paid ticket at most once.</p>
+<dl class="terms">
+<div><dt>Venue rental</dt><dd>The organizer pays the venue for each paid ticket used that day.</dd></div>
+<div><dt>Sponsorship</dt><dd>The sponsor pays the organizer an extra $75,000 if at least 10,000 distinct paid tickets were used by 7 p.m. A guest who leaves before 7 still counts.</dd></div>
+</dl>
+
+<h3>Maya leaves the festival and comes back</h3>
+<p>Maya presents paid ticket 317. Staff scan a new wristband and fasten it to her wrist. She leaves for dinner. Normally she could walk back in by showing the band, with no new scan. Rain has damaged hers, so staff check her ticket, cancel the old band and scan a replacement.</p>
+<ol class="timeline" role="list">
+<li class="in"><b>6:42 p.m.</b><span>First entry with band A12</span></li>
+<li class="mark"><b>7:00 p.m.</b><span>Sponsor deadline</span></li>
+<li class="out"><b>7:16 p.m.</b><span>Return with band B63</span></li>
+</ol>
+
+<h3>What the records show after she returns</h3>
+<p>For paid tickets, the scan log records just the band ID and time. Only the replacement register ties both IDs to the same ticket. The gate report has one row per ticket used. To show the active band, it replaces the previous band ID and scan time whenever staff issue a new one.</p>
+<div class="scroll">
+<table class="data">
+<thead><tr><th scope="col">Record</th><th scope="col">Maya’s entries</th><th scope="col">What it tells us</th></tr></thead>
+<tbody>
+<tr><th scope="row">Gate scan log</th><td>A12 at 6:42 p.m.<br>B63 at 7:16 p.m.</td><td>Staff scanned two different wristbands.</td></tr>
+<tr class="key"><th scope="row">Replacement register</th><td>Ticket 317<br>A12 replaced by B63</td><td>Both bands belong to the same paid ticket.</td></tr>
+<tr><th scope="row">Closing gate report</th><td>Ticket 317 · Active band B63<br>Last scan 7:16 p.m.</td><td>The new scan time has replaced the original.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Does Maya count toward the bonus?</h3>
+<p>Counting rows in the closing report gives the right answer for the venue. But if the organizer filters “Last scan” for times at or before 7 p.m., Maya’s row drops out. Her ticket still qualifies for the bonus because she first entered at 6:42 p.m.</p>
+<p><em>Across the festival, how many qualifying tickets does that filter miss?</em></p>
+</section>
+
+<section class="case" aria-labelledby="discover-title">
+<p class="case-label">Hypothetical festival · 2 of 2 · Illustration only · No model results</p>
+<h2 id="discover-title">How the investigators discover the task</h2>
+<p>The practitioner asks how staff would handle damaged bands. Scripts carry the effects through the records. To avoid steering two investigators toward familiar tests, the practitioner separates their objectives and controls what each can see. The assignment for the model does not yet exist.</p>
+<div class="pair agents">
+<div><p class="tag">Agent 1 · Venue bill</p><h3>Was the venue bill correct?</h3><p>The venue billed for 10,500 tickets. The scan log has 10,536 band IDs. The register links 36 replacements to 36 different tickets. The agent confirms the bill and saves the pairs.</p></div>
+<div><p class="tag">Agent 2 · Contract terms</p><h3>Which fees depend on timing?</h3><p>Without seeing the scans, this agent reviews the contracts. The venue needs an all-day count. The sponsor’s bonus depends on the first time each paid ticket was used.</p></div>
+</div>
+<p class="join">The practitioner asks which first admissions the closing report hides.</p>
+<p>Filtering the closing report for “Last scan” by 7 p.m. yields 9,987 tickets. A script checks the saved pairs against the log. In 12 pairs, both scans were by 7 and the filter counts the ticket. The other 24 guests, including Maya, arrived by 7 and received a replacement after 7.</p>
+<div class="scroll">
+<table class="data figures">
+<thead><tr><th scope="col">Ticket history</th><th scope="col">All day<small>Venue bill</small></th><th scope="col">Last scan by 7<small>Report filter</small></th><th scope="col">First scan by 7<small>Sponsor rule</small></th></tr></thead>
+<tbody>
+<tr><th scope="row">Last scan by 7 p.m.</th><td>9,987</td><td>9,987</td><td>9,987</td></tr>
+<tr class="key"><th scope="row">First by 7, replacement after 7</th><td>24</td><td class="miss">0</td><td>24</td></tr>
+<tr><th scope="row">First scan after 7 p.m.</th><td>489</td><td>0</td><td>0</td></tr>
+<tr class="total"><th scope="row">Distinct paid tickets</th><td>10,500</td><td class="miss">9,987</td><td class="hit">10,011</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tag">The team now drafts the assignment from these findings</p>
+<h3 class="request">“Please prepare the sponsor’s final invoice.”</h3>
+<p>The model gets an invoice worksheet with the base fee and links to the contract and gate report. The contract turns on first use. The report says “Last scan” and links to the full scan log and replacement register. The model can check the times without seeing the investigators’ findings.</p>
+<div class="pair outcomes">
+<div class="miss"><p class="tag">Possible model error</p><p class="figure">9,987 is 13 short of 10,000</p><p>The model leaves $75,000 off the invoice.</p></div>
+<div class="hit"><p class="tag">Bonus due</p><p class="figure">9,987 + 24 = 10,011</p><p>The organizer should add $75,000.</p></div>
+</div>
+</section>
+
+<h2 id="design">Study design and validation</h2>
+<h3>Case selection</h3>
+<p>The candidate pool will consist of assignments created specifically for this study. Approximately five will be shortlisted for expert review based on observed model failures. A model may succeed on other attempts at the same task. For each case, the paper will report model versions, tools, available records and the number of attempts and successes by model. These selected cases cannot establish a failure rate in ordinary work.</p>
+<h3>Validation controls</h3>
+<p>In VADE, reviewers found that scoring requirements exceeded the request in nine of 186 finance tasks [1]. In SynthCorp, an audit of three tasks that all models appeared to fail found correct answers in 53 of 54 runs. Only the format differed [3].</p>
+<p>When an assignment changes, a fresh research agent will run and assess the revision before seeing earlier results. Reassessing an existing response will not count as another attempt.</p>
+<p>Two agent teams will independently review the request, the records available to the solver and the response. One team will also see the reference answer, calculations and scoring criteria. The author will assess both answers against the recipient’s needs and the evidence available at the time. The review may overturn the reference answer.</p>
+<h3>Invited expert review</h3>
+<p>The author will invite finance professionals with extensive experience in AI research, particularly in the evaluation and critical review of tasks designed to assess frontier models. Reviewers will be selected for their combined expertise in professional finance and AI evaluation.</p>
+<p>Reviewers will assess the professional realism of each assignment, the sufficiency and accessibility of the evidence, the validity of the reference answer and scoring criteria, and the materiality of any observed model errors. Unresolved material objections will require narrowing or withdrawing the affected claim.</p>
+<p>Reviewers will be compensated for their time and expertise, irrespective of their conclusions. Each will be invited to contribute a signed commentary identifying which explanations for the observed results they find persuasive, which they do not, and why. No consensus among reviewers will be required.</p>
+
+<h2 id="questions">Questions for subsequent research</h2>
+<dl class="terms">
+<div><dt>Recurrence and cause</dt><dd>How reliably can the method generate additional cases? Do errors recur across attempts and model releases? Which changes to the assignment or evidence alter the outcome?</dd></div>
+<div><dt>Discovery and coverage</dt><dd>Does separating investigation from task design reveal relationships a direct search misses? Do the resulting tasks require judgments absent from existing benchmarks?</dd></div>
+<div><dt>Adaptation and capacity</dt><dd>How do fixed procedures, autonomous revision by agents and human-directed revision compare as models improve? How much expert time does each require? Can other operators reproduce the results?</dd></div>
+<div><dt>Learning</dt><dd>Can experts verify what the scoring rules reward as agents assume more of the design work? Does training on that feedback improve decisions in unfamiliar cases?</dd></div>
+</dl>
+
+<h2 id="references">References</h2>
+<p class="status">Dates of first submission to arXiv or publication in the FinNLP proceedings</p>
+<div class="scroll">
+<table class="data refs">
+<tbody>
+<tr><td>[1]</td><th scope="row">VADE</th><td>Chen et al.</td><td>23 November 2026</td><td>§3.4, Apps. A.1, F.2, H</td><td>arXiv 2611.30202v1</td></tr>
+<tr><td>[2]</td><th scope="row">Data World</th><td>Li et al.</td><td>15 October 2026</td><td>§§3.2–3.4, 4.1–4.2, Table 1</td><td>arXiv 2610.21656v1</td></tr>
+<tr><td>[3]</td><th scope="row">SynthCorp</th><td>Zhang et al.</td><td>10 November 2026</td><td>§§3–4, 5.5</td><td>arXiv 2611.14765v1</td></tr>
+<tr><td>[4]</td><th scope="row">DealTrace</th><td>Hyk</td><td>28 October 2026</td><td>§§2, 4.3, App. B</td><td>FinNLP, pp. 611–631</td></tr>
+<tr><td>[5]</td><th scope="row">Valid but Wrong</th><td>Coumarane</td><td>28 October 2026</td><td>§§4–5, Table 1</td><td>FinNLP, pp. 486–490</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr><a href="research.html">← Research</a>
+</div>
+</main>
+
+  <footer class="colophon">
+    <a class="foot-name" href="index.html">SteadPath Consulting</a>
+    <a class="foot-about" href="about.html">About &amp; contact</a>
+  </footer>
+
+</body>
+</html>
